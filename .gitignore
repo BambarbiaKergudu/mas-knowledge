@@ -1,0 +1,5 @@
+attachments/
+.obsidian/workspace*.json
+.obsidian/cache
+.trash/
+.DS_Store
